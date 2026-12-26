@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "app.vinculoia.com.br" }], "destination": "/app/index.html" },
+    { "source": "/entrar", "destination": "/app/index.html" },
+    { "source": "/", "destination": "/site/index.html" },
+    { "source": "/whatsapp", "destination": "/site/whatsapp.html" },
+    { "source": "/sistema", "destination": "/site/sistema.html" },
+    { "source": "/quem-somos", "destination": "/site/quem-somos.html" },
+    { "source": "/privacidade", "destination": "/site/privacidade.html" }
+  ]
+}
